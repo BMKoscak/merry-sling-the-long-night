@@ -1,0 +1,12 @@
+# Godot cache and local editor state
+.godot/
+*.tmp
+# builds: the game .exe and the trailer go to GitHub Releases instead
+build/
+# raw trailer recordings and rendered cards
+_rec/
+# test screenshots
+_shots/
+# local tool settings
+.claude/
+__pycache__/
